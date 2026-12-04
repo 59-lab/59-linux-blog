@@ -1,4 +1,5 @@
 baseURL = "https://59-lab.github.io/59-linux-blog/"
+
 languageCode = "zh‑cn"
 title = "我的个人博客"
 theme = "PaperMod"

@@ -1,5 +1,5 @@
 ---
-title: "Linux 实验3"
+title: "实验三：Linux Shell 编程及 Makefile 实践"
 date: 2026-10-20
 draft: false
 categories: ["Linux课程"]

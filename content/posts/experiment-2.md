@@ -1,5 +1,5 @@
 ---
-title: "Linux 实验2"
+title: "实验二：Linux 文件管理及文件过滤实践"
 date: 2026-10-20
 draft: false
 categories: ["Linux课程"]

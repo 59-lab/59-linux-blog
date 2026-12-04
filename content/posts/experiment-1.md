@@ -1,5 +1,5 @@
 ---
-title: "Linux 实验1"
+title: "实验一：Linux 安装及基本命令练习"
 date: 2026-10-20
 draft: false
 categories: ["Linux课程"]
